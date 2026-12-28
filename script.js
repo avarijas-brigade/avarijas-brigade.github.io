@@ -28,6 +28,7 @@ const translations = {
     capWipeTitle:"MĀCĪBU STUNDA",capWipeText:"Lady Vashj neatlaida nevienu dzīvu. · Serpentshrine Cavern",
     capWipeEpilogue:"Pēbilde: Lady Vashj vairs nedzīvo. Mēs atgriezāmies — un šoreiz mācību stundu pasniedzām mēs.",
     capOnyTitle:"CONQUEROR OF THE LAIR",capOnyText:"Onyxia gāzta · Onyxia's Lair · reids ar 37+ balsīm Discordā",
+    capWildTitle:"CONQUEROR OF THE WILDS",capWildText:"Valdrus Blackthorne gāzts · The Wild King · kopējs ģildes reids",
     capVideoTitle:"AVĀRIJAS BRIGĀDE FOREVER",capVideoText:"Mūsu ģildes video — divas minūtes tīras Azeroth enerģijas. Uzspied play!",
     capVideo2Title:"ONYXIA DOWN · 40 MAN",capVideo2Text:"Pilns reida video — Onyxia gāšanās 40 man sastāvā. Uzspied play!"
   },
@@ -57,6 +58,7 @@ const translations = {
     capWipeTitle:"A LESSON LEARNED",capWipeText:"Lady Vashj left no one standing. · Serpentshrine Cavern",
     capWipeEpilogue:"Epilogue: Lady Vashj is no longer with us. We came back — and this time we taught the lesson.",
     capOnyTitle:"CONQUEROR OF THE LAIR",capOnyText:"Onyxia slain · Onyxia's Lair · raid with 37+ voices in Discord",
+    capWildTitle:"CONQUEROR OF THE WILDS",capWildText:"Valdrus Blackthorne slain · The Wild King · full guild raid",
     capVideoTitle:"AVĀRIJAS BRIGĀDE FOREVER",capVideoText:"Our guild video — two minutes of pure Azeroth energy. Hit play!",
     capVideo2Title:"ONYXIA DOWN · 40 MAN",capVideo2Text:"Full raid video — Onyxia killed with a 40-man squad. Hit play!"
   }
