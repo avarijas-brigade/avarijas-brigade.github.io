@@ -113,12 +113,12 @@ h1{margin:26px 0 22px;line-height:.9;letter-spacing:1px}
 .hero-bottom{position:absolute;bottom:24px;left:7%;right:7%;display:flex;justify-content:space-between;color:#57534e;font-size:9px;letter-spacing:2px;font-weight:800}
 .hero-bottom i{color:var(--red);font-style:normal;margin:0 8px}
 
-/* ---- top ticker (utility war-band) ---- */
-.ticker{--teeth:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='13' viewBox='0 0 28 13'%3E%3Cpath d='M0 0 H28 V1 L24.5 10 L21 3.5 L16.5 12 L13 5 L9.5 11.5 L6 4 L3 8.5 L0 2 Z' fill='%23080605'/%3E%3C/svg%3E");overflow:hidden;position:relative;background:#150a08;border-bottom:1px solid rgba(184,15,20,.4);padding:9px 0}
-.ticker::after{content:"";position:absolute;left:0;right:0;bottom:0;height:13px;z-index:3;pointer-events:none;background:var(--teeth) repeat-x left top;background-size:28px 13px;transform:scaleY(-1)}
-.ticker-track{display:inline-flex;align-items:center;gap:26px;white-space:nowrap;font-family:var(--font-display);font-size:14px;letter-spacing:2.5px;color:#8a7f72;animation:marquee 22s linear infinite;will-change:transform}
-.ticker-track i{color:var(--red);font-style:normal;font-size:9px}
-.ticker .tk-hot{color:var(--red-hot)}
+/* ---- warcraft logs links (inside raiding card) ---- */
+.wcl-group{margin-top:18px}
+.wcl-label{display:block;margin-bottom:8px;font-family:var(--font-display);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted)}
+.wcl-row{display:flex;gap:10px;flex-wrap:wrap}
+.wcl-link{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;font-family:var(--font-display);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;white-space:nowrap;color:var(--red-hot);text-decoration:none;border:1px solid rgba(255,36,24,.45);background:rgba(184,15,20,.12);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);transition:background .25s,color .25s,border-color .25s,transform .25s}
+.wcl-link:hover{background:var(--red);color:#f5efe4;border-color:var(--red);transform:translateY(-2px)}
 
 /* ---- marquee ---- */
 .marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;background:#0a0807}
