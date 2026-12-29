@@ -10,6 +10,7 @@ const translations = {
     estClassic:"EST. CLASSIC",artCaption:"VIENA BRIGĀDE. VIENS MĒRĶIS.",
     mq1:"LATVIEŠU HORDE ĢILDE",mq2:"REIDI · PVE · PVP · KOPIENA",
     tk1:"REIDI: TREŠD · CETURT · SVĒT 20:00–23:00",tk2:"JAUNI BIEDRI LAIPNI GAIDĪTI",
+    wclLabel:"Mūsu reidu logi",wclLabelOld:"Vecākie logi · Classic ēra",armoryLabel:"Mūsu armory",
     stat1:"WoW saknes",stat2:"EU PvP Ruleset",stat3:"Kopienas valodas",stat4:"Uzņemam jaunus biedrus",
     aboutKicker:"KAS MĒS ESAM",aboutTitle:"VAIRĀK NEKĀ <em>ĢILDE.</em>",aboutIntro:"Avārijas Brigāde ir latviešu WoW kopiena, kas veidojusies kopš World of Warcraft Classic pirmsākumiem. Mūs vieno vēlme spēlēt kopā, palīdzēt cits citam un izbaudīt Azeroth kompānijā.",
     feature1Title:"Latviešu kopiena",feature1Text:"Sazināmies latviski, iepazīstam citus spēlētājus un veidojam draudzīgu vidi gan veterāniem, gan jaunpienācējiem.",
@@ -17,7 +18,7 @@ const translations = {
     feature3Title:"Classic pieredze",feature3Text:"Ģildei ir vairāku gadu Classic WoW spēlēšanas un reidošanas pieredze.",
     raidKicker:"KOPĪGĀ SPĒLE",raidTitle:"SAVĀCAMIES. <em>CĪNĀMIES.</em>",raidText:"Mūsu reidu dienas ir trešdiena, ceturtdiena un svētdiena — reidi notiek no 20:00 līdz 23:00 pēc Latvijas laika. Laiki reizēm var mainīties, tāpēc aktuālo informāciju skati mūsu Discord.",
     scheduleTitle:"PLĀNOTĀS REIDU DIENAS",wednesday:"Trešdiena",thursday:"Ceturtdiena",sunday:"Svētdiena",raidTime:"20:00–23:00",timeNote:"Laiki pēc LV laika zonas un var mainīties — aktuālo skaties Discord.",lootText:"Laupījuma sadalei izmantojam Soft Reserve sistēmu.",
-    joinKicker:"TAVA VIETA IR ŠEIT",recruiting:"JAUNI BIEDRI LAIPNI GAIDĪTI",joinTitle:"PIEVIENOJIES <em>BRIGĀDEI.</em>",joinText:"Vai esi WoW veterāns vai tikai sāc savu piedzīvojumu — ja vēlies spēlēt kopā ar latviešiem, dod mums ziņu!",joinNow:"PIEVIENOTIES DISCORD",ingameInvite:"Vai raksti in-game — <b>Latvijaszila Shadow</b> · <b>Only Heals</b> — un dabūsi invite!",footerIngame:"In-game invite: <b>Latvijaszila Shadow</b> · <b>Only Heals</b>",
+    joinKicker:"TAVA VIETA IR ŠEIT",recruiting:"JAUNI BIEDRI LAIPNI GAIDĪTI",joinTitle:"PIEVIENOJIES <em>BRIGĀDEI.</em>",joinText:"Vai esi WoW veterāns vai tikai sāc savu piedzīvojumu — ja vēlies spēlēt kopā ar latviešiem, dod mums ziņu!",joinNow:"PIEVIENOTIES DISCORD",ingameInvite:"Vai raksti in-game — <b>Latvijaszila Shadow</b> · <b>Eversong Wildrunner</b> · <b>Horrid Sinner</b> · <b>Only Heal</b> — un dabūsi invite!",footerIngame:"In-game invite: <b>Latvijaszila Shadow</b> · <b>Eversong Wildrunner</b> · <b>Horrid Sinner</b> · <b>Only Heal</b>",
     guildNameLabel:"ĢILDE",factionLabel:"FRAKCIJA",serverLabel:"SERVERIS",footerText:"Latviešu World of Warcraft kopiena · Horde · EU PvP Ruleset",fanNote:"Neoficiāla spēlētāju ģildes lapa. World of Warcraft ir Blizzard Entertainment preču zīme.",
     navGallery:"Leģendas",galleryKicker:"MŪSU LEĢENDAS",galleryTitle:"UZVARAS, KAS <em>PALIEK.</em>",galleryIntro:"Mirkļi no mūsu kopīgā ceļa — leģendārie boss killi, ģildes sanāksmes, viena mācību stunda no Lady Vashj un mūsu video.",
     capLichTitle:"THE LIGHT OF DAWN",capLichText:"Lich King gāšanās 25HC · Icecrown Citadel · 18.02.2024.",
@@ -40,6 +41,7 @@ const translations = {
     estClassic:"EST. CLASSIC",artCaption:"ONE BRIGADE. ONE PURPOSE.",
     mq1:"LATVIAN HORDE GUILD",mq2:"RAIDS · PVE · PVP · COMMUNITY",
     tk1:"RAIDS: WED · THU · SUN 20:00–23:00",tk2:"NEW MEMBERS WELCOME",
+    wclLabel:"Our raid logs",wclLabelOld:"Older logs · Classic era",armoryLabel:"Our armory",
     stat1:"WoW roots",stat2:"EU PvP Ruleset",stat3:"Community languages",stat4:"Recruiting new members",
     aboutKicker:"WHO WE ARE",aboutTitle:"MORE THAN A <em>GUILD.</em>",aboutIntro:"Avārijas Brigāde is a Latvian WoW community that dates back to the beginnings of World of Warcraft Classic. We are brought together by the desire to play, help one another and enjoy Azeroth as a team.",
     feature1Title:"Latvian community",feature1Text:"We connect in Latvian, meet fellow players and build a welcoming environment for veterans and newcomers alike.",
@@ -48,7 +50,7 @@ const translations = {
     raidKicker:"PLAYING TOGETHER",raidTitle:"ASSEMBLE. <em>FIGHT.</em>",raidText:"Our raid days are Wednesday, Thursday and Sunday — raids run from 20:00 to 23:00 Latvian time. Times can occasionally change, so check our Discord for the latest info.",
     scheduleTitle:"PLANNED RAID DAYS",wednesday:"Wednesday",thursday:"Thursday",sunday:"Sunday",raidTime:"20:00–23:00",timeNote:"Latvian time zone (EET). Times may vary — check Discord for the latest.",lootText:"We use the Soft Reserve system for loot distribution.",
     joinKicker:"YOUR PLACE IS HERE",recruiting:"NEW MEMBERS WELCOME",joinTitle:"JOIN THE <em>BRIGADE.</em>",joinText:"Whether you are a WoW veteran or just starting your adventure, if you want to play alongside fellow Latvians, get in touch!",
-    joinNow:"JOIN OUR DISCORD",ingameInvite:"Or whisper in-game — <b>Latvijaszila Shadow</b> · <b>Only Heals</b> — and we'll get you an invite!",footerIngame:"In-game invite: <b>Latvijaszila Shadow</b> · <b>Only Heals</b>",guildNameLabel:"GUILD",factionLabel:"FACTION",serverLabel:"SERVER",footerText:"Latvian World of Warcraft community · Horde · EU PvP Ruleset",fanNote:"Unofficial player guild website. World of Warcraft is a trademark of Blizzard Entertainment.",
+    joinNow:"JOIN OUR DISCORD",ingameInvite:"Or whisper in-game — <b>Latvijaszila Shadow</b> · <b>Eversong Wildrunner</b> · <b>Horrid Sinner</b> · <b>Only Heal</b> — and we'll get you an invite!",footerIngame:"In-game invite: <b>Latvijaszila Shadow</b> · <b>Eversong Wildrunner</b> · <b>Horrid Sinner</b> · <b>Only Heal</b>",guildNameLabel:"GUILD",factionLabel:"FACTION",serverLabel:"SERVER",footerText:"Latvian World of Warcraft community · Horde · EU PvP Ruleset",fanNote:"Unofficial player guild website. World of Warcraft is a trademark of Blizzard Entertainment.",
     navGallery:"Legends",galleryKicker:"OUR LEGENDS",galleryTitle:"VICTORIES THAT <em>LAST.</em>",galleryIntro:"Moments from our journey — legendary boss kills, guild gatherings, one unforgettable lesson from Lady Vashj, and our video.",
     capLichTitle:"THE LIGHT OF DAWN",capLichText:"Heroic: Fall of the Lich King (25) · Icecrown Citadel · Feb 18, 2024.",
     capRagTitle:"HEROIC: RAGNAROS",capRagText:"The Firelord falls · Firelands · Feb 13, 2025.",
@@ -81,7 +83,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 /* ---------- marquee: duplicate track for seamless loop ---------- */
 (function(){
-  ["marqueeTrack","tickerTrack"].forEach(id=>{
+  ["marqueeTrack"].forEach(id=>{
     const track = document.getElementById(id);
     if(track) track.innerHTML += track.innerHTML;
   });
